@@ -1,0 +1,53 @@
+.calendar-heading { display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 22px; }
+.calendar-heading h1 { margin: 5px 0; color: #28252f; font: 800 29px 'Manrope',sans-serif; letter-spacing: -.8px; }
+.calendar-heading p { margin: 0; color: #908c98; font-size: 12px; }
+.calendar-heading-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.calendar-connect-note > div { display: grid; gap: 6px; min-width: 0; }
+.calendar-connect-note a { color: #5e3a8b; font-size: 10px; font-weight: 700; }
+.calendar-connect-note code { overflow-wrap: anywhere; color: #7d7486; font-size: 9px; }
+.calendar-local-warning { color: #a14c3e !important; }
+.calendar-connect-note { display: flex; align-items: center; gap: 11px; margin-bottom: 25px; padding: 13px 15px; border: 1px solid #e8e0f0; border-radius: 10px; color: #765d90; background: #f7f3fa; }
+.calendar-connect-note > span { display: grid; place-items: center; width: 27px; height: 27px; flex: 0 0 auto; border-radius: 8px; color: #5b3094; background: #ebe2f5; font-size: 15px; }
+.calendar-connect-note p { margin: 0; font-size: 10px; line-height: 1.55; }
+.calendar-timeline { display: grid; gap: 23px; }
+.calendar-day h2 { display: flex; align-items: center; gap: 9px; margin: 0 0 10px; color: #48434f; font: 700 13px 'Manrope',sans-serif; text-transform: capitalize; }
+.calendar-day h2 > span { width: 8px; height: 8px; border-radius: 50%; background: #6a3da7; box-shadow: 0 0 0 4px #efe9f7; }
+.calendar-day-events { display: grid; gap: 9px; padding-left: 17px; border-left: 1px solid #e5dcec; }
+.calendar-event { display: flex; align-items: center; gap: 16px; padding: 15px; border: 1px solid #eeebf1; border-radius: 11px; background: #fff; box-shadow: 0 2px 8px #2c203908; }
+.calendar-event-time { display: grid; min-width: 46px; gap: 4px; color: #56515e; text-align: center; }
+.calendar-event-time b { font-size: 12px; }
+.calendar-event-time span { color: #a09ba6; font-size: 10px; }
+.calendar-event-detail { flex: 1; min-width: 0; }
+.calendar-event-category { color: #7553a1; font-size: 9px; font-weight: 700; }
+.calendar-event-detail h3 { margin: 3px 0; color: #34303a; font: 700 13px 'Manrope',sans-serif; }
+.calendar-event-detail p { margin: 0; color: #918c97; font-size: 10px; }
+.calendar-google-link { flex: 0 0 auto; padding: 8px 10px; border: 1px solid #e7e1ed; border-radius: 7px; color: #62408e; background: #fff; font-size: 9px; font-weight: 700; text-decoration: none; }
+.calendar-google-link:hover { border-color: #bca5d6; background: #faf7fd; }
+.calendar-empty { margin-top: 15px; }
+.notification-wrap { position: relative; }
+.notification-popover { position: absolute; top: 48px; right: -25px; z-index: 40; width: min(335px,calc(100vw - 28px)); padding: 14px; border: 1px solid #ece8f0; border-radius: 12px; background: #fff; box-shadow: 0 15px 40px #2a1e381f; }
+.notification-popover > div:first-child { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; color: #393540; font: 700 12px 'Manrope',sans-serif; }
+.notification-popover > div:first-child button { width: 25px; height: 25px; border: 0; border-radius: 7px; color: #77717f; background: #f6f3f8; font-size: 18px; }
+.holiday-notice { margin: 5px 0; padding: 10px; border-radius: 8px; color: #645072; background: #f7f3fa; font-size: 10px; line-height: 1.5; }
+.notification-next { margin: 10px 0 5px; color: #98939d; font-size: 9px; }
+.delete-event-button { color: #b34150; }
+.delete-event-button:hover { color: #8f2735; }
+.organizer-profile-link { display: flex; align-items: center; gap: 7px; padding: 0; border: 0; color: #674491; background: transparent; font-size: 11px; text-align: left; }
+.organizer-profile-link:hover { color: #45206f; text-decoration: underline; }
+.category-more { margin: 0; white-space: nowrap; }
+.button:disabled { cursor: not-allowed; opacity: .6; transform: none; }
+
+@media (max-width: 560px) {
+  .calendar-heading { align-items: flex-start; flex-direction: column; }
+  .calendar-heading h1 { font-size: 24px; }
+  .calendar-heading p { font-size: 10px; }
+  .calendar-heading-actions { width: 100%; }
+  .calendar-heading-actions .button { width: 100%; }
+  .calendar-heading .button span { display: inline; }
+  .calendar-event { align-items: flex-start; gap: 10px; padding: 11px 9px; }
+  .calendar-event-time { min-width: 39px; }
+  .calendar-google-link { align-self: center; padding: 7px; font-size: 8px; }
+  .calendar-event-detail h3 { font-size: 11px; }
+  .calendar-event-detail p { font-size: 9px; }
+  .notification-popover { right: -50px; }
+}
