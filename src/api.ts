@@ -1,4 +1,5 @@
-const API_BASE = (import.meta.env.VITE_API_URL || 'http://localhost:3000/api').replace(/\/$/, '')
+const defaultApiBase = `${window.location.protocol}//${window.location.hostname}:3000/api`
+const API_BASE = (import.meta.env.VITE_API_URL || defaultApiBase).replace(/\/$/, '')
 
 export type User = {
   id: number
@@ -55,7 +56,7 @@ async function request<T>(path: string, options: RequestInit = {}, token?: strin
   try {
     response = await fetch(`${API_BASE}${path}`, { ...options, headers })
   } catch {
-    throw new Error('Nem érhető el a szerver. Ellenőrizd, hogy a backend fut-e a http://localhost:3000 címen.')
+    throw new Error(`Nem érhető el az API (${API_BASE}). Ellenőrizd, hogy a backend fut-e, és a hálózatról elérhető-e.`)
   }
   const data = await response.json().catch(() => null)
   if (!response.ok) {
