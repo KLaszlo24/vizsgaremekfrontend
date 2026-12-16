@@ -5,3 +5,4 @@ button { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #bca3df; outline-offset: 2px; }
 #root { min-height: 100vh; }
 ::selection { color: #38205a; background: #e6daf5; }
+   
